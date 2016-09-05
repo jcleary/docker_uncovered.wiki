@@ -1,4 +1,4 @@
-Here is a simple menu-bar tool for managing your local Docker machine. It's a BitBar plugin, so you'll need to install that first, and then drop this file into the plugins folder
+This is a simple menu-bar tool for managing your local Docker machine. It's a BitBar plugin, so you'll need to install that first, and then create a file inside the plugins folder called `docker.15s.sh` as follows:
 
 ```bash
 #!/usr/bin/env bash
