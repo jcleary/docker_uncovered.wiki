@@ -5,7 +5,7 @@
 | `docker-machine start`  | Start the machine |
 | `docker-machine stop`   | Stop the machine |
 
-Docker Compose
+# Docker Compose
 |  Command                | Description                                |
 | ----------------------- | ------------------------------------------ |
 | `docker-compose up`     | Bring up the project in the current folder |
