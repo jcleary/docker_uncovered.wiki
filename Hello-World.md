@@ -17,3 +17,9 @@ Check to see if any containers are running:
 ```bash
 > docker ps
 ```
+
+Create a phpinfo page run it in a container using the PHP 7.0 image:
+```bash
+> echo "<?php phpinfo();" > index.php
+> docker run -d -p 80:80 --name php-hello-world -v "$PWD":/var/www/html php:7.0-apache
+```
