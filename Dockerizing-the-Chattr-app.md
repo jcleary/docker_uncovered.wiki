@@ -1,8 +1,8 @@
-Chattr is a very basic app I built to help demonstrate how powerful and yet simple Docker can be. It's a simple polling app that allows anonymous participants to vote questions. The app requires three services to run:
+Chattr is a small app I built to help demonstrate how simple and yet powerful Docker can be. It's a polling app that allows anonymous participants to vote questions. The app requires three services to run:
 
-* *web* - the PHP app running under Apache
-* *db* - A MySQL instance used to record the questions and ansers
-* *redis* - The in-memory data structure store used for keeping track of votes
+* *web* - the PHP app running under Apache.
+* *db* - A MySQL instance used to record the questions and answers.
+* *redis* - The in-memory data structure store which is used for keeping track of votes.
 
 This is the `docker-compose.yml` file:
 
