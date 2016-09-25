@@ -28,3 +28,5 @@ Create a phpinfo page run it in a container using the PHP 7.0 image:
 > echo "<?php phpinfo();" > index.php
 > docker run -d -p 80:80 --name php-hello-world -v "$PWD":/var/www/html php:7.0-apache
 ```
+
+[![asciicast](https://asciinema.org/a/1ab5brswzzk2qnr0m73t12ovc.png)](https://asciinema.org/a/1ab5brswzzk2qnr0m73t12ovc)
