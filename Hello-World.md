@@ -1,3 +1,8 @@
+If you haven't already done so, you'll need to create a default machine:
+```bash
+> docker-machine create -d virtualbox default
+```
+
 Check to see if the default machine is running:
 ```bash
 > docker-machine start default
