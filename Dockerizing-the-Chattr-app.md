@@ -62,4 +62,4 @@ COPY . ./
 ```
 
 Here is the app running locally:
-[![asciicast](https://asciinema.org/a/7e8nv5rd2nhfghq6oc3vi2gqn.png)](https://asciinema.org/a/7e8nv5rd2nhfghq6oc3vi2gqn)
+[![asciicast](https://asciinema.org/a/6dg6ik3qarlfsoscvlk1w7lyq.png)](https://asciinema.org/a/6dg6ik3qarlfsoscvlk1w7lyq)
