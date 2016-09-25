@@ -1,7 +1,7 @@
 # Docker Machine / Host Commands
 |  Command                 | Description                            |
 | ------------------------ | -------------------------------------- |
-| `docker-machine status`  | Check if the machine(host) is running  |
+| `docker-machine status`  | Check if the machine is running  |
 | `docker-machine start`   | Start the machine |
 | `docker-machine stop`    | Stop the machine |
 | `docker-machine restart` | Restart the machine |
