@@ -5,24 +5,24 @@ This is a simple menu-bar tool for managing your local Docker machine. It's a Bi
 export PATH="/usr/local/bin:/usr/bin:$PATH"
 
 whale='🐳'
+machine='default'
 
-if [ "`docker-machine status`" = "Running" ]; then
-	eval $(docker-machine env default)
+if [ "`docker-machine status $machine`" = "Running" ]; then
+	eval $(docker-machine env $machine)
 	containers=(`docker ps --format "{{.Names}}"`)
 	echo "${#containers[@]} ↑ $whale | color=green "
 	echo "---"
 	echo "Kill all processes | bash='docker kill \$(docker ps -q) && exit' refresh=true"
-	echo "Stop 'default' machine | bash='/usr/local/bin/docker-machine stop default && exit' refresh=true"
+	echo "Stop '$machine' machine | bash='/usr/local/bin/docker-machine stop $machine && exit' refresh=true"
 	echo "---"
 
-	
 	for i in "${containers[@]}"
 	do
 	   echo "$i | bash='docker exec -it $i bash'"
-	done	
+	done
 else
 	echo "↓ $whale | color=red"
 	echo "---"
-	echo "Start 'default' machine | bash='/usr/local/bin/docker-machine start default && exit' refresh=true"
+	echo "Start '$machine' machine | bash='/usr/local/bin/docker-machine start $machine && exit' refresh=true"
 fi
 ```
