@@ -24,3 +24,5 @@ web:
     - '80:80'
   sequential_deployment: true
 ```
+
+You'll need to edit the above to reflect your particular apps configuration. Now, once you push to your repo, Docker Hub will build a new image, and once that has finished a new container will be deployed to Docker Cloud for your app.
