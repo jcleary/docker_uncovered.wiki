@@ -1,6 +1,6 @@
 
 * On [Docker Hub](https://hub.docker.com/) create an *Automated Build* (Create | Create Autoamted Build) and selecte either a GitHub or BitBucket repo.
-* Check the *Build Settings* for the repo - you will need a brach build for master with a Docker Tag Name of "latest" and another for developer called "develop"
+* Check the *Build Settings* for the repo - you will need a brach build for master with a Docker Tag Name of "latest" and another for develop called "develop"
 * Create a VM on your preferred cloud provide (AWS, MS Azure, Digital Ocean, SoftLayer or Pakcet)
 * Head over to [Docker Cloud](https://cloud.docker.com/) and add a Node. Choose "Bring Your Own Node" and follow the instructions.
 * Go to Stack and click "Create". Here is the `Stackfile` for Chattr
