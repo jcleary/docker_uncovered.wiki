@@ -1,6 +1,6 @@
-Notes, examples and links from my '[Docker Uncovered](http://conference.phpnw.org.uk/phpnw16/speakers/john-cleary/)' talk which I presented at [PHPNW16 Conference](http://conference.phpnw.org.uk/phpnw16/).
+Here are some notes, examples and links from my '[Docker Uncovered](http://conference.phpnw.org.uk/phpnw16/speakers/john-cleary/)' talk which I presented at [PHPNW16 Conference](http://conference.phpnw.org.uk/phpnw16/).
 
-# Contents
+## Contents
 
 * [[Hello World|Hello-World]] step-by-step through running a single command in a Docker container
 * [[Dockerizing the Chattr App|Dockerizing-the-Chattr-app]] takes a simple PHP app and gets it running in Docker
