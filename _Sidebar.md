@@ -3,3 +3,5 @@
 [[Dockerizing the Chattr App|Dockerizing-the-Chattr-app]]
 
 [[Docker Cheatsheet & BASH Aliases|Docker-Cheatsheet-and-Bash-aliases]]
+
+[[BitBar Plug-in|BitBar-Plug-in]]
