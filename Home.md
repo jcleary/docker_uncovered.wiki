@@ -3,5 +3,5 @@ Notes, examples and links from my '[Docker Uncovered](http://conference.phpnw.or
 # Contents
 
 * [[Hello World|Hello-World]] step-by-step through running a single command in a Docker container
-* [[Dockerizing the Chattr App||Dockerizing-the-Chattr-app]] takes a simple PHP app and gets it running in Docker
-* [[Docker Cheatsheet & BASH aliases||Docker-Cheatsheet-and-Bash-aliases]] are the most-frequently used commands and a few handy aliases for your `~/.bash_profile`
+* [[Dockerizing the Chattr App|Dockerizing-the-Chattr-app]] takes a simple PHP app and gets it running in Docker
+* [[Docker Cheatsheet & BASH aliases|Docker-Cheatsheet-and-Bash-aliases]] are the most-frequently used commands and a few handy aliases for your `~/.bash_profile`
