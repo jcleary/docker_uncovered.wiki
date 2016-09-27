@@ -6,4 +6,4 @@
 
 [[BitBar Plug-in|BitBar-Plug-in]]
 
-[[Deploying to Docker Cloud||Deploying-to-Docker-Cloud]]
+[[Deploying to Docker Cloud|Deploying-to-Docker-Cloud]]
