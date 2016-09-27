@@ -1,1 +1,1 @@
-Notes, examples and links from my '[Docker Uncovered](http://conference.phpnw.org.uk/phpnw16/speakers/john-cleary/)' talk at the [PHPNW16 Conference](http://conference.phpnw.org.uk/phpnw16/)
+Notes, examples and links from my '[Docker Uncovered](http://conference.phpnw.org.uk/phpnw16/speakers/john-cleary/)' talk which I presented at [PHPNW16 Conference](http://conference.phpnw.org.uk/phpnw16/)
