@@ -8,9 +8,9 @@ Check to see if the default machine is running:
 > docker-machine start default
 ```
 
-Start the default machine:
+Load up the environment variables for `docker` and `docker-compose`:
 ```bash
-> docker-machine start
+> eval $(docker-machine env default)
 ```
 
 Run `echo "Hello World!"` in a container using the `ubuntu` image:
